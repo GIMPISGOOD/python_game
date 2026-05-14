@@ -1,0 +1,4177 @@
+{
+  "subtitles": [
+    {
+      "time": 1.0,
+      "duration": 3.0,
+      "text": "草，你还真敢开始啊？我赌你撑不过10秒。",
+      "size": 54,
+      "color": [
+        255,
+        80,
+        80
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 5.0,
+      "duration": 3.5,
+      "text": "想知道你此时的精神状态吗？assets文件夹下有一张background.png.1试着把后面的.1去掉然后重新启动一次游戏",
+      "size": 48,
+      "color": [
+        255,
+        120,
+        70
+      ],
+      "position": "bottom",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 10.0,
+      "duration": 3.0,
+      "text": "加速道具给你用，纯属暴殄天物，废物。",
+      "size": 51,
+      "color": [
+        255,
+        70,
+        70
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 15.0,
+      "duration": 3.0,
+      "text": "我他妈见过石狮子转弯都比你灵活，丢人。",
+      "size": 54,
+      "color": [
+        255,
+        90,
+        90
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 20.0,
+      "duration": 3.5,
+      "text": "你眼睛长屁股上了？那么大个道具看不见？",
+      "size": 51,
+      "color": [
+        255,
+        100,
+        60
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 25.0,
+      "duration": 3.0,
+      "text": "就这？我奶奶假牙没戴都跑得比你快。",
+      "size": 57,
+      "color": [
+        255,
+        75,
+        75
+      ],
+      "position": "bottom",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 30.0,
+      "duration": 3.5,
+      "text": "你是用脚玩的还是用脸在键盘上滚？",
+      "size": 54,
+      "color": [
+        255,
+        110,
+        50
+      ],
+      "position": "center",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 35.0,
+      "duration": 3.0,
+      "text": "后面那坨红色的东西快舔到你屁股了，傻逼。",
+      "size": 48,
+      "color": [
+        255,
+        85,
+        85
+      ],
+      "position": "bottom",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 40.0,
+      "duration": 3.5,
+      "text": "你搁这儿画迷宫呢？走的什么狗屎路线。",
+      "size": 51,
+      "color": [
+        255,
+        95,
+        65
+      ],
+      "position": "top",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 45.0,
+      "duration": 3.0,
+      "text": "捡个道具能死啊？非得绕过去，脑子有坑。",
+      "size": 54,
+      "color": [
+        255,
+        70,
+        80
+      ],
+      "position": "center",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 50.0,
+      "duration": 3.0,
+      "text": "你是不是觉得这游戏有自动导航？想屁吃呢。",
+      "size": 51,
+      "color": [
+        255,
+        105,
+        55
+      ],
+      "position": "bottom",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 55.0,
+      "duration": 3.5,
+      "text": "我操，你这操作看得我想把屏幕吃了。",
+      "size": 57,
+      "color": [
+        255,
+        60,
+        60
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 60.0,
+      "duration": 3.0,
+      "text": "一分钟了还没死？运气不错嘛狗东西。",
+      "size": 54,
+      "color": [
+        255,
+        90,
+        70
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 65.0,
+      "duration": 3.0,
+      "text": "你这分数，我撒把米在键盘上，鸡都比你玩得好。",
+      "size": 48,
+      "color": [
+        255,
+        80,
+        75
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 70.0,
+      "duration": 3.5,
+      "text": "你是来收集道具的还是来表演如何完美避开的？",
+      "size": 51,
+      "color": [
+        255,
+        75,
+        85
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 75.0,
+      "duration": 3.0,
+      "text": "我建议你把键盘换成方向盘，可能更适合你。",
+      "size": 54,
+      "color": [
+        255,
+        100,
+        60
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 80.0,
+      "duration": 3.5,
+      "text": "你他妈到底在躲什么？那是道具不是地雷，傻逼。",
+      "size": 51,
+      "color": [
+        255,
+        65,
+        65
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 85.0,
+      "duration": 3.0,
+      "text": "你这手速，打字都费劲还玩游戏呢？",
+      "size": 57,
+      "color": [
+        255,
+        85,
+        70
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 90.0,
+      "duration": 3.0,
+      "text": "一半时间过去了，你分数跟被狗啃了一样。",
+      "size": 54,
+      "color": [
+        255,
+        95,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 95.0,
+      "duration": 3.5,
+      "text": "你是不是在等敌人自己摔死？想得真美。",
+      "size": 51,
+      "color": [
+        255,
+        70,
+        80
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 100.0,
+      "duration": 3.0,
+      "text": "我看你玩得这么菜，血压都上来了，操。",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        55
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 105.0,
+      "duration": 3.0,
+      "text": "你这反应速度，跟树懒有得一拼。",
+      "size": 54,
+      "color": [
+        255,
+        80,
+        75
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 110.0,
+      "duration": 3.5,
+      "text": "你确定你会用键盘？要不试试触屏？",
+      "size": 51,
+      "color": [
+        255,
+        105,
+        60
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 115.0,
+      "duration": 3.0,
+      "text": "我操，你这路线规划是让狗设计的吗？",
+      "size": 57,
+      "color": [
+        255,
+        65,
+        70
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 120.0,
+      "duration": 3.5,
+      "text": "两分钟了，你唯一值得骄傲的就是还没死，废物。",
+      "size": 54,
+      "color": [
+        255,
+        90,
+        65
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 125.0,
+      "duration": 3.0,
+      "text": "你是不是把道具当装饰品了？倒是捡啊！",
+      "size": 51,
+      "color": [
+        255,
+        75,
+        80
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 130.0,
+      "duration": 3.0,
+      "text": "你搁这儿玩贪吃蛇呢？绕来绕去有毛病。",
+      "size": 57,
+      "color": [
+        255,
+        85,
+        55
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 135.0,
+      "duration": 3.5,
+      "text": "后面那家伙快亲到你了，你他妈倒是加速啊。",
+      "size": 54,
+      "color": [
+        255,
+        60,
+        75
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 140.0,
+      "duration": 3.0,
+      "text": "你玩得这么烂，你家里人造吗？",
+      "size": 51,
+      "color": [
+        255,
+        100,
+        60
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 145.0,
+      "duration": 3.5,
+      "text": "我对你的操作已经无语了，自生自灭吧。",
+      "size": 57,
+      "color": [
+        255,
+        70,
+        70
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 150.0,
+      "duration": 3.0,
+      "text": "你是不是觉得自己玩得还挺好？醒醒吧。",
+      "size": 54,
+      "color": [
+        255,
+        80,
+        65
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 155.0,
+      "duration": 3.5,
+      "text": "这分数，我拿鼻孔玩都比你高。",
+      "size": 51,
+      "color": [
+        255,
+        95,
+        55
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 160.0,
+      "duration": 3.0,
+      "text": "你他妈是不是快被追上了还有空看字幕？",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        80
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 165.0,
+      "duration": 3.0,
+      "text": "别挣扎了，躺平吧，你注定是个失败者。",
+      "size": 54,
+      "color": [
+        255,
+        75,
+        70
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 170.0,
+      "duration": 3.5,
+      "text": "你走位跟老年痴呆一样，能不能清醒点？",
+      "size": 51,
+      "color": [
+        255,
+        85,
+        60
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 175.0,
+      "duration": 3.0,
+      "text": "道具就在你面前，你他妈是近视还是瞎？",
+      "size": 57,
+      "color": [
+        255,
+        65,
+        65
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 180.0,
+      "duration": 3.5,
+      "text": "三分钟了，你的人生也差不多这样混过去的吧。",
+      "size": 54,
+      "color": [
+        255,
+        90,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 185.0,
+      "duration": 3.0,
+      "text": "我建议你卸载游戏，去玩扫雷吧。",
+      "size": 51,
+      "color": [
+        255,
+        70,
+        75
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 190.0,
+      "duration": 3.5,
+      "text": "你这操作，说是用脚玩的都侮辱了脚。",
+      "size": 57,
+      "color": [
+        255,
+        80,
+        70
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 195.0,
+      "duration": 3.0,
+      "text": "你跑得这么慢，是不是键盘没插好？",
+      "size": 54,
+      "color": [
+        255,
+        100,
+        60
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 200.0,
+      "duration": 3.0,
+      "text": "你要不要考虑换个游戏？这个不适合你，废物。",
+      "size": 51,
+      "color": [
+        255,
+        55,
+        70
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 205.0,
+      "duration": 3.5,
+      "text": "我操，敌人就在你背后，你他妈没感觉吗？",
+      "size": 57,
+      "color": [
+        255,
+        75,
+        55
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 210.0,
+      "duration": 3.0,
+      "text": "你这反应能力，地震了你都跑不掉。",
+      "size": 54,
+      "color": [
+        255,
+        85,
+        65
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 215.0,
+      "duration": 3.5,
+      "text": "你是不是在等奇迹发生？别做梦了。",
+      "size": 51,
+      "color": [
+        255,
+        65,
+        80
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 220.0,
+      "duration": 3.0,
+      "text": "你玩得这么烂还有勇气继续，佩服你的脸皮。",
+      "size": 57,
+      "color": [
+        255,
+        90,
+        60
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 225.0,
+      "duration": 3.0,
+      "text": "你他妈到底有没有看过屏幕？",
+      "size": 54,
+      "color": [
+        255,
+        70,
+        70
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 230.0,
+      "duration": 3.5,
+      "text": "你这路线，是在画地图还是在逃跑？",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        55
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 235.0,
+      "duration": 3.0,
+      "text": "我劝你放弃，这游戏不适合手残党。",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        75
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 240.0,
+      "duration": 3.5,
+      "text": "四分钟了，你的表现完美诠释了什么叫菜。",
+      "size": 54,
+      "color": [
+        255,
+        95,
+        60
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 245.0,
+      "duration": 3.0,
+      "text": "你捡道具的速度比乌龟还慢，真他妈绝了。",
+      "size": 51,
+      "color": [
+        255,
+        65,
+        70
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 250.0,
+      "duration": 3.5,
+      "text": "你是不是觉得这游戏会可怜你自动加分？傻逼。",
+      "size": 57,
+      "color": [
+        255,
+        75,
+        65
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 255.0,
+      "duration": 3.0,
+      "text": "你这操作看得我尴尬癌都犯了。",
+      "size": 54,
+      "color": [
+        255,
+        85,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 260.0,
+      "duration": 3.5,
+      "text": "你能不能别像个没头苍蝇一样乱转？",
+      "size": 51,
+      "color": [
+        255,
+        100,
+        65
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 265.0,
+      "duration": 3.0,
+      "text": "你的分数跟你智商一样低，没救了。",
+      "size": 57,
+      "color": [
+        255,
+        70,
+        75
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 270.0,
+      "duration": 3.0,
+      "text": "后面那个红玩意儿是你债主吗？追得这么紧。",
+      "size": 54,
+      "color": [
+        255,
+        60,
+        60
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 275.0,
+      "duration": 3.5,
+      "text": "你的存在证明了人类进化还有很长的路要走。",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        70
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 280.0,
+      "duration": 3.0,
+      "text": "你跑得这么慢，是不是在等敌人请你吃饭？",
+      "size": 57,
+      "color": [
+        255,
+        90,
+        55
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 285.0,
+      "duration": 3.5,
+      "text": "我操，你倒是转向啊，撞墙有瘾是吧？",
+      "size": 54,
+      "color": [
+        255,
+        55,
+        80
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 290.0,
+      "duration": 3.0,
+      "text": "你他妈是不是开着一档在跑？",
+      "size": 51,
+      "color": [
+        255,
+        75,
+        55
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 295.0,
+      "duration": 3.5,
+      "text": "这游戏要是能退款，你早他妈退了吧。",
+      "size": 57,
+      "color": [
+        255,
+        65,
+        75
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 300.0,
+      "duration": 3.0,
+      "text": "五分钟了还没赢，你是不是打算玩到过年？",
+      "size": 54,
+      "color": [
+        255,
+        85,
+        60
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 305.0,
+      "duration": 3.5,
+      "text": "你这水平，幼儿园小朋友都比你强。",
+      "size": 51,
+      "color": [
+        255,
+        70,
+        65
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 310.0,
+      "duration": 3.0,
+      "text": "我建议你把游戏声音关了，免得听到我的嘲讽。",
+      "size": 57,
+      "color": [
+        255,
+        95,
+        70
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 315.0,
+      "duration": 3.5,
+      "text": "你跑得这么怂，上辈子是只老鼠吧。",
+      "size": 54,
+      "color": [
+        255,
+        60,
+        70
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 320.0,
+      "duration": 3.0,
+      "text": "敌人的AI都比你聪明，你知道这意味着什么吗？",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        55
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 325.0,
+      "duration": 3.5,
+      "text": "别玩了，去睡一觉吧，梦里什么都有。",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        75
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 330.0,
+      "duration": 3.0,
+      "text": "你的分数跟你的存款一样，都是零蛋。",
+      "size": 54,
+      "color": [
+        255,
+        75,
+        60
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 335.0,
+      "duration": 3.5,
+      "text": "你他妈是在玩还是在梦游？给点反应行不行。",
+      "size": 51,
+      "color": [
+        255,
+        90,
+        65
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 340.0,
+      "duration": 3.0,
+      "text": "你是不是在等敌人自己消失？童话看多了吧。",
+      "size": 57,
+      "color": [
+        255,
+        65,
+        80
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 345.0,
+      "duration": 3.5,
+      "text": "你这操作，要是直播绝对零弹幕，没人看。",
+      "size": 54,
+      "color": [
+        255,
+        85,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 350.0,
+      "duration": 3.0,
+      "text": "时间快没了，你的分数还跟屎一样。",
+      "size": 51,
+      "color": [
+        255,
+        70,
+        70
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 355.0,
+      "duration": 3.5,
+      "text": "你活得这么久纯属运气，不是实力。",
+      "size": 57,
+      "color": [
+        255,
+        100,
+        60
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 360.0,
+      "duration": 3.0,
+      "text": "六分钟了，你他妈是来养老的吗？",
+      "size": 54,
+      "color": [
+        255,
+        55,
+        65
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 365.0,
+      "duration": 3.5,
+      "text": "你是不是觉得敌人会被你蠢死？",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        75
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 370.0,
+      "duration": 3.0,
+      "text": "你的逃跑路线就像你的人生，毫无规划。",
+      "size": 57,
+      "color": [
+        255,
+        65,
+        60
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 375.0,
+      "duration": 3.5,
+      "text": "你捡道具的样子像极了乞丐抢钱。",
+      "size": 54,
+      "color": [
+        255,
+        90,
+        70
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 380.0,
+      "duration": 3.0,
+      "text": "你是不是手残到连方向键都按不对？",
+      "size": 51,
+      "color": [
+        255,
+        75,
+        55
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 385.0,
+      "duration": 3.5,
+      "text": "你这水平，别说通关了，活下来都是奇迹。",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        80
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 390.0,
+      "duration": 3.0,
+      "text": "你他妈到底知不知道道具是干嘛的？",
+      "size": 54,
+      "color": [
+        255,
+        85,
+        60
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 395.0,
+      "duration": 3.5,
+      "text": "你是我见过最菜的玩家，没有之一。",
+      "size": 51,
+      "color": [
+        255,
+        70,
+        65
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 400.0,
+      "duration": 3.0,
+      "text": "后面那家伙都快把你裤子扒了，你还在散步。",
+      "size": 57,
+      "color": [
+        255,
+        100,
+        70
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 405.0,
+      "duration": 3.5,
+      "text": "你能活到现在，我真的很意外。",
+      "size": 54,
+      "color": [
+        255,
+        60,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 410.0,
+      "duration": 3.0,
+      "text": "你的手速跟你脑子转速差不多，都是零。",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        75
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 415.0,
+      "duration": 3.5,
+      "text": "你是不是觉得绕圈圈很帅？其实蠢到家了。",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        70
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 420.0,
+      "duration": 3.0,
+      "text": "七分钟了，你唯一的成就就是还没卸载。",
+      "size": 54,
+      "color": [
+        255,
+        75,
+        60
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 425.0,
+      "duration": 3.5,
+      "text": "你这分数，我撒泡尿都比这多。",
+      "size": 51,
+      "color": [
+        255,
+        90,
+        65
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 430.0,
+      "duration": 3.0,
+      "text": "你他妈到底会不会看小地图？",
+      "size": 57,
+      "color": [
+        255,
+        65,
+        75
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 435.0,
+      "duration": 3.5,
+      "text": "你跑得这么慢，是不是在给敌人机会？",
+      "size": 54,
+      "color": [
+        255,
+        85,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 440.0,
+      "duration": 3.0,
+      "text": "我操，你倒是用道具啊，留着过年吗？",
+      "size": 51,
+      "color": [
+        255,
+        70,
+        80
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 445.0,
+      "duration": 3.5,
+      "text": "你的反应时间够我写完一篇论文了。",
+      "size": 57,
+      "color": [
+        255,
+        100,
+        60
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 450.0,
+      "duration": 3.0,
+      "text": "你是不是觉得敌人追不上你？太天真了。",
+      "size": 54,
+      "color": [
+        255,
+        55,
+        70
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 455.0,
+      "duration": 3.5,
+      "text": "你玩游戏的姿势是不是躺着用脸滚键盘？",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        55
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 460.0,
+      "duration": 3.0,
+      "text": "别玩了，这游戏对你来说太难了，真的。",
+      "size": 57,
+      "color": [
+        255,
+        65,
+        80
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 465.0,
+      "duration": 3.5,
+      "text": "你是我见过最能躲道具的玩家，反向天赋拉满。",
+      "size": 54,
+      "color": [
+        255,
+        75,
+        60
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 470.0,
+      "duration": 3.0,
+      "text": "你这分数，狗看了都摇头。",
+      "size": 51,
+      "color": [
+        255,
+        90,
+        70
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 475.0,
+      "duration": 3.5,
+      "text": "时间快到了，你他妈还不赶紧收集道具？",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        65
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 480.0,
+      "duration": 3.0,
+      "text": "八分钟了，你玩得还跟第一秒一样烂。",
+      "size": 54,
+      "color": [
+        255,
+        85,
+        75
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 485.0,
+      "duration": 3.5,
+      "text": "你的存在让游戏开发者感到羞愧。",
+      "size": 51,
+      "color": [
+        255,
+        70,
+        60
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 490.0,
+      "duration": 3.0,
+      "text": "你是不是用舌头在按键？",
+      "size": 57,
+      "color": [
+        255,
+        100,
+        55
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 495.0,
+      "duration": 3.5,
+      "text": "你这逃跑技术，遇到真危险你早死了。",
+      "size": 54,
+      "color": [
+        255,
+        60,
+        75
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 500.0,
+      "duration": 3.0,
+      "text": "你他妈是不是以为开着护盾就无敌了？",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        65
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 505.0,
+      "duration": 3.5,
+      "text": "我看你玩得这么烂，都想替你玩了。",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        80
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 510.0,
+      "duration": 3.0,
+      "text": "你的分数跟你的人生一样，毫无起色。",
+      "size": 54,
+      "color": [
+        255,
+        75,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 515.0,
+      "duration": 3.5,
+      "text": "你是不是觉得这游戏会自己通关？",
+      "size": 51,
+      "color": [
+        255,
+        90,
+        70
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 520.0,
+      "duration": 3.0,
+      "text": "别玩了，去搬砖吧，可能更适合你。",
+      "size": 57,
+      "color": [
+        255,
+        65,
+        65
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 525.0,
+      "duration": 3.5,
+      "text": "你跑得这么慢，敌人都不好意思追了。",
+      "size": 54,
+      "color": [
+        255,
+        85,
+        60
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 530.0,
+      "duration": 3.0,
+      "text": "你的操作是来搞笑的吗？我他妈笑不出来。",
+      "size": 51,
+      "color": [
+        255,
+        70,
+        75
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 535.0,
+      "duration": 3.5,
+      "text": "时间快耗光了，你还有什么遗言吗？",
+      "size": 57,
+      "color": [
+        255,
+        100,
+        65
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 540.0,
+      "duration": 3.0,
+      "text": "九分钟了还没赢，你是不是在挑战最长失败纪录？",
+      "size": 54,
+      "color": [
+        255,
+        55,
+        60
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 545.0,
+      "duration": 3.5,
+      "text": "你是我见过的第一个能把逃跑玩成静止的人。",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        80
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 550.0,
+      "duration": 3.0,
+      "text": "你他妈到底想不想赢？我看着都着急。",
+      "size": 57,
+      "color": [
+        255,
+        65,
+        55
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 555.0,
+      "duration": 3.5,
+      "text": "你的分数跟零的区别就是多占了一个格子。",
+      "size": 54,
+      "color": [
+        255,
+        90,
+        75
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 560.0,
+      "duration": 3.0,
+      "text": "你是不是在等系统自动帮你玩？",
+      "size": 51,
+      "color": [
+        255,
+        75,
+        60
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 565.0,
+      "duration": 3.5,
+      "text": "你玩得这么差，还好意思继续，勇气可嘉。",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        75
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 570.0,
+      "duration": 3.0,
+      "text": "你是我玩这个游戏以来见过的最差玩家。",
+      "size": 54,
+      "color": [
+        255,
+        85,
+        65
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 575.0,
+      "duration": 3.5,
+      "text": "后面那家伙都快亲到你了，你他妈在发什么呆？",
+      "size": 51,
+      "color": [
+        255,
+        70,
+        55
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 580.0,
+      "duration": 3.0,
+      "text": "你的反应速度跟拨号上网似的，慢得要命。",
+      "size": 57,
+      "color": [
+        255,
+        100,
+        70
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 585.0,
+      "duration": 3.5,
+      "text": "别挣扎了，你已经输了，只是在拖延时间。",
+      "size": 54,
+      "color": [
+        255,
+        60,
+        80
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 590.0,
+      "duration": 3.0,
+      "text": "你他妈到底是来玩游戏还是来受虐的？",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        65
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 595.0,
+      "duration": 3.5,
+      "text": "你的分数，我闭着眼睛都比你高。",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        70
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 600.0,
+      "duration": 3.0,
+      "text": "十分钟了，你创造了史上最慢通关纪录。",
+      "size": 54,
+      "color": [
+        255,
+        75,
+        60
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 605.0,
+      "duration": 3.5,
+      "text": "你是不是在用意念玩游戏？",
+      "size": 51,
+      "color": [
+        255,
+        90,
+        55
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 610.0,
+      "duration": 3.0,
+      "text": "你是我见过最废的玩家，连道具都不会用。",
+      "size": 57,
+      "color": [
+        255,
+        65,
+        75
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 615.0,
+      "duration": 3.5,
+      "text": "敌人追你这么久也该累了，你他妈倒是争气点。",
+      "size": 54,
+      "color": [
+        255,
+        85,
+        65
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 620.0,
+      "duration": 3.0,
+      "text": "你的脑子里装的是浆糊吗？路线规划得跟屎一样。",
+      "size": 51,
+      "color": [
+        255,
+        70,
+        70
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 625.0,
+      "duration": 3.5,
+      "text": "时间要到了，你的分数还是那副死样子。",
+      "size": 57,
+      "color": [
+        255,
+        100,
+        60
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 630.0,
+      "duration": 3.0,
+      "text": "你是不是觉得输了也有安慰奖？想得美。",
+      "size": 54,
+      "color": [
+        255,
+        55,
+        80
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 635.0,
+      "duration": 3.5,
+      "text": "你碰墙的次数比捡道具的次数还多。",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        55
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 640.0,
+      "duration": 3.0,
+      "text": "你相信吗？你现在退出游戏，没人会记得你。",
+      "size": 54,
+      "color": [
+        255,
+        65,
+        60
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 645.0,
+      "duration": 3.5,
+      "text": "后面那坨红色是对你人生的隐喻——永远追着你。",
+      "size": 51,
+      "color": [
+        255,
+        90,
+        70
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 650.0,
+      "duration": 3.0,
+      "text": "你他妈以为每局都能碰到弱智敌人吗？",
+      "size": 57,
+      "color": [
+        255,
+        70,
+        55
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 655.0,
+      "duration": 3.5,
+      "text": "加速道具捡了跟没捡一样，你是多慢才能这样？",
+      "size": 54,
+      "color": [
+        255,
+        85,
+        80
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 660.0,
+      "duration": 3.0,
+      "text": "你的手速，我只能用灾难来形容。",
+      "size": 51,
+      "color": [
+        255,
+        55,
+        65
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 665.0,
+      "duration": 3.5,
+      "text": "11分钟，你知道正常人多久通关吗？你两倍都不到。",
+      "size": 57,
+      "color": [
+        255,
+        100,
+        75
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 670.0,
+      "duration": 3.0,
+      "text": "你这水平，别说通关，不死就是胜利。",
+      "size": 54,
+      "color": [
+        255,
+        65,
+        70
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 675.0,
+      "duration": 3.5,
+      "text": "你的操作让人严重怀疑你是不是第一次碰键盘。",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        60
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 680.0,
+      "duration": 3.0,
+      "text": "你他妈在玩什么？我完全看不懂。",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        80
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 685.0,
+      "duration": 3.5,
+      "text": "你的分数跟你智商一样，基本为零。",
+      "size": 54,
+      "color": [
+        255,
+        75,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 690.0,
+      "duration": 3.0,
+      "text": "我见过手残的，没见过你这么残的。",
+      "size": 51,
+      "color": [
+        255,
+        90,
+        65
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 695.0,
+      "duration": 3.5,
+      "text": "时间快见底了，你还有什么可说的？废物。",
+      "size": 57,
+      "color": [
+        255,
+        60,
+        75
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 700.0,
+      "duration": 3.0,
+      "text": "你逃跑的路线是用筛子摇出来的吗？毫无逻辑。",
+      "size": 54,
+      "color": [
+        255,
+        85,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 705.0,
+      "duration": 3.5,
+      "text": "你是在玩游戏还是在创作抽象画？",
+      "size": 51,
+      "color": [
+        255,
+        70,
+        80
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 710.0,
+      "duration": 3.0,
+      "text": "你这表现，我奶奶从棺材里爬出来都能赢你。",
+      "size": 57,
+      "color": [
+        255,
+        100,
+        60
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 715.0,
+      "duration": 3.5,
+      "text": "别玩了，你妈喊你回家吃饭，丢人现眼。",
+      "size": 54,
+      "color": [
+        255,
+        55,
+        70
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 720.0,
+      "duration": 3.0,
+      "text": "十二分钟，你是打算把这游戏玩到老死吗？",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        65
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 725.0,
+      "duration": 3.5,
+      "text": "你的每条路都通向失败，真他妈绝了。",
+      "size": 57,
+      "color": [
+        255,
+        65,
+        75
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 730.0,
+      "duration": 3.0,
+      "text": "你是不是觉得只要活着就算赢了？天真。",
+      "size": 54,
+      "color": [
+        255,
+        90,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 735.0,
+      "duration": 3.5,
+      "text": "你的反应速度可以跟化石媲美了。",
+      "size": 51,
+      "color": [
+        255,
+        70,
+        70
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 740.0,
+      "duration": 3.0,
+      "text": "你他妈到底会不会玩游戏？我气得头发都掉了。",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        60
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 745.0,
+      "duration": 3.5,
+      "text": "道具在你旁边你都能绕开，你是来搞笑的吧。",
+      "size": 54,
+      "color": [
+        255,
+        85,
+        75
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 750.0,
+      "duration": 3.0,
+      "text": "你这么玩下去，敌人都不好意思杀你了。",
+      "size": 51,
+      "color": [
+        255,
+        100,
+        65
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 755.0,
+      "duration": 3.5,
+      "text": "你是我见过的跑得最慢还最自信的傻逼。",
+      "size": 57,
+      "color": [
+        255,
+        60,
+        80
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 760.0,
+      "duration": 3.0,
+      "text": "时间快结束了，你的分数还是零头的一半。",
+      "size": 54,
+      "color": [
+        255,
+        75,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 765.0,
+      "duration": 3.5,
+      "text": "你是在给后面那家伙当导游吗？到处逛。",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        70
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 770.0,
+      "duration": 3.0,
+      "text": "你这操作，我拿脚都能玩得比你好。",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        75
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 775.0,
+      "duration": 3.5,
+      "text": "你的人生也跟这游戏一样，永远在被追赶。",
+      "size": 54,
+      "color": [
+        255,
+        90,
+        60
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 780.0,
+      "duration": 3.0,
+      "text": "十三分钟，你唯一的成就是证明了自己有多菜。",
+      "size": 51,
+      "color": [
+        255,
+        65,
+        65
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 785.0,
+      "duration": 3.5,
+      "text": "你是不是觉得这游戏还能存档？不能，傻逼。",
+      "size": 57,
+      "color": [
+        255,
+        70,
+        80
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 790.0,
+      "duration": 3.0,
+      "text": "后面那家伙是你前女友吗？追得这么狠。",
+      "size": 54,
+      "color": [
+        255,
+        85,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 795.0,
+      "duration": 3.5,
+      "text": "你跑得这么烂，是不是故意在气我？",
+      "size": 51,
+      "color": [
+        255,
+        100,
+        70
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 800.0,
+      "duration": 3.0,
+      "text": "你的分数要是换成钱，连根冰棍都买不起。",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        60
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 805.0,
+      "duration": 3.5,
+      "text": "我看你玩得这么痛苦，建议直接卸载。",
+      "size": 54,
+      "color": [
+        255,
+        75,
+        75
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 810.0,
+      "duration": 3.0,
+      "text": "你是不是在用脚趾头按方向键？",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        55
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 815.0,
+      "duration": 3.5,
+      "text": "你他妈到底在躲什么？那是道具不是地雷！",
+      "size": 57,
+      "color": [
+        255,
+        65,
+        70
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 820.0,
+      "duration": 3.0,
+      "text": "你的操作，让我对人类的未来感到担忧。",
+      "size": 54,
+      "color": [
+        255,
+        90,
+        65
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 825.0,
+      "duration": 3.5,
+      "text": "十四分钟，你是不是打算玩到天荒地老？",
+      "size": 51,
+      "color": [
+        255,
+        70,
+        60
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 830.0,
+      "duration": 3.0,
+      "text": "你捡个道具比女人生孩子还费劲。",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        80
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 835.0,
+      "duration": 3.5,
+      "text": "你这水平，打游戏是在浪费电。",
+      "size": 54,
+      "color": [
+        255,
+        85,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 840.0,
+      "duration": 3.0,
+      "text": "你的逃跑路线像是喝醉了画的草图。",
+      "size": 51,
+      "color": [
+        255,
+        100,
+        75
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 845.0,
+      "duration": 3.5,
+      "text": "我操，你倒是往有道具的地方跑啊！",
+      "size": 57,
+      "color": [
+        255,
+        60,
+        65
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 850.0,
+      "duration": 3.0,
+      "text": "敌人马上就要抓到你了，你他妈还在绕圈。",
+      "size": 54,
+      "color": [
+        255,
+        75,
+        70
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 855.0,
+      "duration": 3.5,
+      "text": "你的分数是你智商的真实写照。",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        60
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 860.0,
+      "duration": 3.0,
+      "text": "你是不是把键盘拿反了在玩？",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        75
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 865.0,
+      "duration": 3.5,
+      "text": "十五分钟，你创造了史上最烂纪录。",
+      "size": 54,
+      "color": [
+        255,
+        90,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 870.0,
+      "duration": 3.0,
+      "text": "你他妈玩个游戏怎么这么多内心戏？动啊！",
+      "size": 51,
+      "color": [
+        255,
+        65,
+        80
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 875.0,
+      "duration": 3.5,
+      "text": "你的存在就是对这个游戏最大的侮辱。",
+      "size": 57,
+      "color": [
+        255,
+        70,
+        65
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 880.0,
+      "duration": 3.0,
+      "text": "我看了这么久，你的操作就没对过。",
+      "size": 54,
+      "color": [
+        255,
+        85,
+        70
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 885.0,
+      "duration": 3.5,
+      "text": "你跑得这么怂，是不是欠后面那家伙钱了？",
+      "size": 51,
+      "color": [
+        255,
+        100,
+        55
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 890.0,
+      "duration": 3.0,
+      "text": "你的反应时间够宇宙诞生一次了。",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        80
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 895.0,
+      "duration": 3.5,
+      "text": "时间快到了，你还有什么要狡辩的？",
+      "size": 54,
+      "color": [
+        255,
+        75,
+        60
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 900.0,
+      "duration": 3.0,
+      "text": "十五分钟你都没赢，你是不是在报复社会？",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        75
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 905.0,
+      "duration": 3.5,
+      "text": "你他妈把道具当摆设，我真服了。",
+      "size": 57,
+      "color": [
+        255,
+        65,
+        55
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 910.0,
+      "duration": 3.0,
+      "text": "你这操作，我家的猫都能玩得比你好。",
+      "size": 54,
+      "color": [
+        255,
+        90,
+        70
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 915.0,
+      "duration": 3.5,
+      "text": "你是在用生命诠释什么叫废物。",
+      "size": 51,
+      "color": [
+        255,
+        70,
+        55
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 920.0,
+      "duration": 3.0,
+      "text": "后面那家伙快追上你了，你他妈倒是跑啊！",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        70
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 925.0,
+      "duration": 3.5,
+      "text": "你的分数让我怀疑你是不是没长手。",
+      "size": 54,
+      "color": [
+        255,
+        85,
+        65
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 930.0,
+      "duration": 3.0,
+      "text": "你是不是觉得输了也能重来所以无所谓？真没出息。",
+      "size": 51,
+      "color": [
+        255,
+        100,
+        60
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 935.0,
+      "duration": 3.5,
+      "text": "你这路线，闭着眼睛随机走都比你强。",
+      "size": 57,
+      "color": [
+        255,
+        60,
+        80
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 940.0,
+      "duration": 3.0,
+      "text": "快结束了，你的表现完美诠释了什么叫失败。",
+      "size": 54,
+      "color": [
+        255,
+        75,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 945.0,
+      "duration": 3.5,
+      "text": "你是我见过的第一个能把逃跑玩得这么难看的人。",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        70
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 950.0,
+      "duration": 3.0,
+      "text": "你他妈是不是觉得这游戏会自动加分？醒醒吧。",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        65
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 955.0,
+      "duration": 3.5,
+      "text": "你的手速跟树懒的性生活一样稀少。",
+      "size": 54,
+      "color": [
+        255,
+        90,
+        75
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 960.0,
+      "duration": 3.0,
+      "text": "十六分钟，你的人生也差不多这样浪费了吧。",
+      "size": 51,
+      "color": [
+        255,
+        65,
+        60
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 965.0,
+      "duration": 3.5,
+      "text": "你这水平，我都不好意思叫你继续玩了。",
+      "size": 57,
+      "color": [
+        255,
+        70,
+        80
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 970.0,
+      "duration": 3.0,
+      "text": "你是不是在等着被追上然后怪运气不好？",
+      "size": 54,
+      "color": [
+        255,
+        85,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 975.0,
+      "duration": 3.5,
+      "text": "道具比你妈都爱你，你还不捡。",
+      "size": 51,
+      "color": [
+        255,
+        100,
+        70
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 980.0,
+      "duration": 3.0,
+      "text": "你的操作看得我前列腺都发炎了。",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        75
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 985.0,
+      "duration": 3.5,
+      "text": "最后几秒了，你还有什么想说的？废物。",
+      "size": 54,
+      "color": [
+        255,
+        75,
+        60
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 990.0,
+      "duration": 3.0,
+      "text": "游戏结束，你失败得像你的人生一样彻底。",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        65
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 995.0,
+      "duration": 3.5,
+      "text": "GG，你这个彻头彻尾的失败者。",
+      "size": 57,
+      "color": [
+        255,
+        60,
+        70
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1000.0,
+      "duration": 3.0,
+      "text": "你连羞辱你的人都打不过，还能干什么？",
+      "size": 54,
+      "color": [
+        255,
+        90,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1005.0,
+      "duration": 3.5,
+      "text": "下次开局前先想想自己配不配，傻逼。",
+      "size": 51,
+      "color": [
+        255,
+        65,
+        80
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1010.0,
+      "duration": 3.0,
+      "text": "再玩一次你还是这德行，信不信？",
+      "size": 57,
+      "color": [
+        255,
+        70,
+        65
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1015.0,
+      "duration": 3.5,
+      "text": "你对键盘最大的尊重就是别碰它。",
+      "size": 54,
+      "color": [
+        255,
+        85,
+        75
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1020.0,
+      "duration": 3.0,
+      "text": "你玩游戏的最高成就就是打开这个界面。",
+      "size": 51,
+      "color": [
+        255,
+        100,
+        60
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1025.0,
+      "duration": 3.5,
+      "text": "草泥马，玩了这么久还这么菜，退游吧。",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        80
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1030.0,
+      "duration": 3.0,
+      "text": "你身上最值钱的就是这点嘲讽字幕了。",
+      "size": 54,
+      "color": [
+        255,
+        75,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1035.0,
+      "duration": 3.5,
+      "text": "你以为玩久了就能变强？你这辈子都不可能。",
+      "size": 51,
+      "color": [
+        255,
+        90,
+        70
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1040.0,
+      "duration": 3.0,
+      "text": "别玩了，你妈喊你回家吃饭。",
+      "size": 57,
+      "color": [
+        255,
+        65,
+        65
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1045.0,
+      "duration": 3.5,
+      "text": "你的操作让我想把眼睛捐了。",
+      "size": 54,
+      "color": [
+        255,
+        80,
+        60
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1050.0,
+      "duration": 3.0,
+      "text": "你他妈是来测试游戏下限的吗？",
+      "size": 51,
+      "color": [
+        255,
+        70,
+        75
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1055.0,
+      "duration": 3.5,
+      "text": "你连怎么输都不知道，这才是最可悲的。",
+      "size": 57,
+      "color": [
+        255,
+        100,
+        55
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1060.0,
+      "duration": 3.0,
+      "text": "你的游戏水平比你人品还低。",
+      "size": 54,
+      "color": [
+        255,
+        55,
+        70
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1065.0,
+      "duration": 3.5,
+      "text": "玩得好的人叫高手，你叫低能儿。",
+      "size": 51,
+      "color": [
+        255,
+        85,
+        65
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1070.0,
+      "duration": 3.0,
+      "text": "你的逃跑路线是用屁股想的吗？",
+      "size": 57,
+      "color": [
+        255,
+        60,
+        80
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1075.0,
+      "duration": 3.5,
+      "text": "你连道具的种类都分不清吧，文盲。",
+      "size": 54,
+      "color": [
+        255,
+        75,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1080.0,
+      "duration": 3.0,
+      "text": "我操，你是不是觉得失败是正常结局？",
+      "size": 51,
+      "color": [
+        255,
+        90,
+        75
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1085.0,
+      "duration": 3.5,
+      "text": "你的手跟你的脑子一样，都是摆设。",
+      "size": 57,
+      "color": [
+        255,
+        65,
+        60
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1090.0,
+      "duration": 3.0,
+      "text": "敌人已经懒得追了，因为你实在太菜了。",
+      "size": 54,
+      "color": [
+        255,
+        80,
+        70
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1095.0,
+      "duration": 3.5,
+      "text": "你这操作，我给零分，怕你骄傲。",
+      "size": 51,
+      "color": [
+        255,
+        70,
+        55
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1100.0,
+      "duration": 3.0,
+      "text": "你确定你不是在帮敌人测试AI？",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        80
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1105.0,
+      "duration": 3.5,
+      "text": "你的最高连败纪录是多少？说出来让我笑笑。",
+      "size": 54,
+      "color": [
+        255,
+        85,
+        60
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1110.0,
+      "duration": 3.0,
+      "text": "你他妈是不是用手肘在按键盘？",
+      "size": 51,
+      "color": [
+        255,
+        100,
+        65
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1115.0,
+      "duration": 3.5,
+      "text": "你的分数跟你的未来一样，一片漆黑。",
+      "size": 57,
+      "color": [
+        255,
+        60,
+        75
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1120.0,
+      "duration": 3.0,
+      "text": "玩了快二十分钟，你唯一的成就就是还睁着眼。",
+      "size": 54,
+      "color": [
+        255,
+        75,
+        65
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1125.0,
+      "duration": 3.5,
+      "text": "你是不是觉得自己还有救？别骗自己了。",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        55
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1130.0,
+      "duration": 3.0,
+      "text": "你是我见过的第一个把逃跑玩成原地踏步的人。",
+      "size": 57,
+      "color": [
+        255,
+        65,
+        80
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1135.0,
+      "duration": 3.5,
+      "text": "我建议你把游戏声音关了，免得被我骂哭。",
+      "size": 54,
+      "color": [
+        255,
+        90,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1140.0,
+      "duration": 3.0,
+      "text": "你这种人玩什么游戏，去当陪练都没人要。",
+      "size": 51,
+      "color": [
+        255,
+        70,
+        70
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1145.0,
+      "duration": 3.5,
+      "text": "你的存在就是对这个游戏机制的最大嘲讽。",
+      "size": 57,
+      "color": [
+        255,
+        100,
+        60
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1150.0,
+      "duration": 3.0,
+      "text": "你是不是把失败当成人生目标了？",
+      "size": 54,
+      "color": [
+        255,
+        55,
+        70
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1155.0,
+      "duration": 3.5,
+      "text": "你他妈到底是在玩游戏还是在表演如何送死？",
+      "size": 51,
+      "color": [
+        255,
+        85,
+        65
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1160.0,
+      "duration": 3.0,
+      "text": "你的手速比我打喷嚏还慢。",
+      "size": 57,
+      "color": [
+        255,
+        60,
+        80
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1165.0,
+      "duration": 3.5,
+      "text": "你这么菜还这么自信，真是人间奇迹。",
+      "size": 54,
+      "color": [
+        255,
+        75,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1170.0,
+      "duration": 3.0,
+      "text": "你玩得跟屎一样，还好意思继续？",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        75
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1175.0,
+      "duration": 3.5,
+      "text": "我佩服的不是你的技术，而是你的厚脸皮。",
+      "size": 57,
+      "color": [
+        255,
+        65,
+        65
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1180.0,
+      "duration": 3.0,
+      "text": "你确定你不是用嘴在操作键盘？",
+      "size": 54,
+      "color": [
+        255,
+        90,
+        70
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1185.0,
+      "duration": 3.5,
+      "text": "你的逃跑路线是用脚画的吗？",
+      "size": 51,
+      "color": [
+        255,
+        70,
+        60
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1190.0,
+      "duration": 3.0,
+      "text": "你他妈玩得差还不让人说？玻璃心废物。",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        75
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1195.0,
+      "duration": 3.5,
+      "text": "后面那家伙都快跟你结拜了，追得这么亲。",
+      "size": 54,
+      "color": [
+        255,
+        85,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1200.0,
+      "duration": 3.0,
+      "text": "你的分数要是能换积分，连一根毛都换不到。",
+      "size": 51,
+      "color": [
+        255,
+        100,
+        70
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1205.0,
+      "duration": 3.5,
+      "text": "又失败了吧？我就知道会这样，你永远不行。",
+      "size": 57,
+      "color": [
+        255,
+        60,
+        65
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1210.0,
+      "duration": 3.0,
+      "text": "你是不是觉得重来就会变强？基因不行的。",
+      "size": 54,
+      "color": [
+        255,
+        75,
+        80
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1215.0,
+      "duration": 3.5,
+      "text": "你是我见过的唯一一个越玩越菜的人。",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        55
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1220.0,
+      "duration": 3.0,
+      "text": "我求你了，别玩了，你这是在污染游戏环境。",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        80
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1225.0,
+      "duration": 3.5,
+      "text": "你的操作，放到网上能当反面教材用十年。",
+      "size": 54,
+      "color": [
+        255,
+        90,
+        60
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1230.0,
+      "duration": 3.0,
+      "text": "你他妈是在用生命诠释什么叫一无是处。",
+      "size": 51,
+      "color": [
+        255,
+        65,
+        70
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1235.0,
+      "duration": 3.5,
+      "text": "你是不是以为每局都有新手保护？想太多。",
+      "size": 57,
+      "color": [
+        255,
+        70,
+        65
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1240.0,
+      "duration": 3.0,
+      "text": "你的分数跟你个人卫生一样，惨不忍睹。",
+      "size": 54,
+      "color": [
+        255,
+        85,
+        75
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1245.0,
+      "duration": 3.5,
+      "text": "你玩游戏的唯一作用就是给敌人提供成就感。",
+      "size": 51,
+      "color": [
+        255,
+        100,
+        55
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1250.0,
+      "duration": 3.0,
+      "text": "我操，你倒是用道具啊，它们是会咬你吗？",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        75
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1255.0,
+      "duration": 3.5,
+      "text": "你的路线规划能力，狗见了都摇头。",
+      "size": 54,
+      "color": [
+        255,
+        75,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1260.0,
+      "duration": 3.0,
+      "text": "你知道吗？你这水平，AI都想给你放水。",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        70
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1265.0,
+      "duration": 3.5,
+      "text": "你的存在让游戏难度自动降了一档。",
+      "size": 57,
+      "color": [
+        255,
+        60,
+        60
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1270.0,
+      "duration": 3.0,
+      "text": "你他妈是不是在等系统可怜你？不会的。",
+      "size": 54,
+      "color": [
+        255,
+        90,
+        65
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1275.0,
+      "duration": 3.5,
+      "text": "你这种人，重开一万次也是失败。",
+      "size": 51,
+      "color": [
+        255,
+        65,
+        80
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1280.0,
+      "duration": 3.0,
+      "text": "你的大脑和小脑是不是都没连上键盘？",
+      "size": 57,
+      "color": [
+        255,
+        70,
+        55
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1285.0,
+      "duration": 3.5,
+      "text": "玩了这么久，你的技术跟你刚出生时一样。",
+      "size": 54,
+      "color": [
+        255,
+        85,
+        70
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1290.0,
+      "duration": 3.0,
+      "text": "你是我见过的唯一一个能用脸滚键盘还比你强的人。",
+      "size": 51,
+      "color": [
+        255,
+        100,
+        60
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1295.0,
+      "duration": 3.5,
+      "text": "后面那家伙都快追上你了，你他妈还有空看字？",
+      "size": 57,
+      "color": [
+        255,
+        55,
+        80
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1300.0,
+      "duration": 3.0,
+      "text": "你的分数跟你的人生一样低到谷底。",
+      "size": 54,
+      "color": [
+        255,
+        75,
+        65
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1305.0,
+      "duration": 3.5,
+      "text": "你是不是把失败当成荣誉勋章了？",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        55
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1310.0,
+      "duration": 3.0,
+      "text": "你玩得这么烂，我骂你都怕你承受不住。",
+      "size": 57,
+      "color": [
+        255,
+        65,
+        75
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1315.0,
+      "duration": 3.5,
+      "text": "草，你是来玩游戏的还是来搞笑的？",
+      "size": 54,
+      "color": [
+        255,
+        90,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1320.0,
+      "duration": 3.0,
+      "text": "你每走一步都在为失败铺路。",
+      "size": 51,
+      "color": [
+        255,
+        70,
+        70
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1325.0,
+      "duration": 3.5,
+      "text": "你对这个游戏的唯一贡献就是拉低胜率。",
+      "size": 57,
+      "color": [
+        255,
+        100,
+        65
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1330.0,
+      "duration": 3.0,
+      "text": "你他妈是不是在用舌头舔屏幕代替操作？",
+      "size": 54,
+      "color": [
+        255,
+        55,
+        70
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1335.0,
+      "duration": 3.5,
+      "text": "你的逃跑速度跟你公务员的办事效率一样低。",
+      "size": 51,
+      "color": [
+        255,
+        85,
+        60
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1340.0,
+      "duration": 3.0,
+      "text": "别挣扎了，你这辈子都不会赢的。",
+      "size": 57,
+      "color": [
+        255,
+        60,
+        80
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1345.0,
+      "duration": 3.5,
+      "text": "你玩游戏的唯一意义就是证明别人的强大。",
+      "size": 54,
+      "color": [
+        255,
+        75,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1350.0,
+      "duration": 3.0,
+      "text": "我建议你把电脑捐了，别浪费电了。",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        75
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1355.0,
+      "duration": 3.5,
+      "text": "你这种人，连当炮灰都不够格。",
+      "size": 57,
+      "color": [
+        255,
+        65,
+        60
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1360.0,
+      "duration": 3.0,
+      "text": "你的大脑是单核处理器吧？反应这么慢。",
+      "size": 54,
+      "color": [
+        255,
+        90,
+        70
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1365.0,
+      "duration": 3.5,
+      "text": "你他妈是把道具当成装饰品了？",
+      "size": 51,
+      "color": [
+        255,
+        70,
+        55
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1370.0,
+      "duration": 3.0,
+      "text": "你的操作比我打喷嚏时突然闭眼还失控。",
+      "size": 57,
+      "color": [
+        255,
+        100,
+        75
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1375.0,
+      "duration": 3.5,
+      "text": "你不仅玩得烂，还玩得特别执着，真是可悲。",
+      "size": 54,
+      "color": [
+        255,
+        55,
+        65
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1380.0,
+      "duration": 3.0,
+      "text": "你跑得这么慢，后面那家伙都不好意思加速了。",
+      "size": 51,
+      "color": [
+        255,
+        85,
+        80
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1385.0,
+      "duration": 3.5,
+      "text": "你的路线规划能力跟三岁小孩的涂鸦一样。",
+      "size": 57,
+      "color": [
+        255,
+        60,
+        70
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1390.0,
+      "duration": 3.0,
+      "text": "你是不是在等奇迹发生？不会的，放弃吧。",
+      "size": 54,
+      "color": [
+        255,
+        75,
+        60
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1395.0,
+      "duration": 3.5,
+      "text": "你这种人开外挂都赢不了，别说手动玩了。",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        55
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1400.0,
+      "duration": 3.0,
+      "text": "你的存在证明了达尔文进化论还有遗漏。",
+      "size": 57,
+      "color": [
+        255,
+        65,
+        80
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1405.0,
+      "duration": 3.5,
+      "text": "你他妈越玩越回去，是在倒着进化吗？",
+      "size": 54,
+      "color": [
+        255,
+        90,
+        65
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1410.0,
+      "duration": 3.0,
+      "text": "你的分数要是变成钱，连买张厕纸都不够。",
+      "size": 51,
+      "color": [
+        255,
+        70,
+        70
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1415.0,
+      "duration": 3.5,
+      "text": "我骂你都是在浪费我的键盘寿命。",
+      "size": 57,
+      "color": [
+        255,
+        100,
+        55
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1420.0,
+      "duration": 3.0,
+      "text": "你这种水平，去参加最菜比赛都是冠军。",
+      "size": 54,
+      "color": [
+        255,
+        55,
+        75
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1425.0,
+      "duration": 3.5,
+      "text": "你在游戏里迷路的样子真让人心疼。",
+      "size": 51,
+      "color": [
+        255,
+        85,
+        55
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1430.0,
+      "duration": 3.0,
+      "text": "你他妈是不是在用遥控器玩游戏？",
+      "size": 57,
+      "color": [
+        255,
+        60,
+        80
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1435.0,
+      "duration": 3.5,
+      "text": "你的手速跟你的智商一样，处于休眠状态。",
+      "size": 54,
+      "color": [
+        255,
+        75,
+        70
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1440.0,
+      "duration": 3.0,
+      "text": "你活着就是在给人类平均水平拖后腿。",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        60
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1445.0,
+      "duration": 3.5,
+      "text": "你的逃跑路线比我喝完酒回家的路还曲折。",
+      "size": 57,
+      "color": [
+        255,
+        65,
+        65
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1450.0,
+      "duration": 3.0,
+      "text": "你这种人，系统应该直接判负，省得浪费时间。",
+      "size": 54,
+      "color": [
+        255,
+        90,
+        75
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1455.0,
+      "duration": 3.5,
+      "text": "你玩游戏的最高水平就是打开主菜单。",
+      "size": 51,
+      "color": [
+        255,
+        70,
+        55
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1460.0,
+      "duration": 3.0,
+      "text": "你知道吗？连AI都在同情你。",
+      "size": 57,
+      "color": [
+        255,
+        100,
+        70
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1465.0,
+      "duration": 3.5,
+      "text": "你的存在让我对教育产生了怀疑。",
+      "size": 54,
+      "color": [
+        255,
+        55,
+        60
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1470.0,
+      "duration": 3.0,
+      "text": "你他妈能不能别碰这个游戏了？求你了。",
+      "size": 57,
+      "color": [
+        255,
+        85,
+        65
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1475.0,
+      "duration": 3.5,
+      "text": "你的分数跟你的人格一样不值一提。",
+      "size": 51,
+      "color": [
+        255,
+        75,
+        80
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1480.0,
+      "duration": 3.0,
+      "text": "你这种人，人生跟游戏一样，永远在逃跑。",
+      "size": 54,
+      "color": [
+        255,
+        60,
+        70
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1485.0,
+      "duration": 3.5,
+      "text": "我骂你骂得词穷了，因为你实在太没救了。",
+      "size": 57,
+      "color": [
+        255,
+        80,
+        55
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1490.0,
+      "duration": 3.0,
+      "text": "你能活着这么久，说明运气还没用完。",
+      "size": 51,
+      "color": [
+        255,
+        90,
+        60
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1495.0,
+      "duration": 3.5,
+      "text": "你的操作，让我想跑过去把你的键盘砸了。",
+      "size": 54,
+      "color": [
+        255,
+        65,
+        75
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1500.0,
+      "duration": 3.0,
+      "text": "这游戏有胜利结局吗？对你来说确实没有。",
+      "size": 57,
+      "color": [
+        255,
+        70,
+        65
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1505.0,
+      "duration": 3.5,
+      "text": "你是我见过的唯一一个被游戏玩的人。",
+      "size": 54,
+      "color": [
+        255,
+        100,
+        80
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1510.0,
+      "duration": 3.0,
+      "text": "别反抗了，你出生就注定是个失败者。",
+      "size": 51,
+      "color": [
+        255,
+        55,
+        70
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1515.0,
+      "duration": 3.5,
+      "text": "你这种人，卸载游戏是对开发者最大的尊重。",
+      "size": 57,
+      "color": [
+        255,
+        85,
+        75
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1520.0,
+      "duration": 3.0,
+      "text": "你的游戏生涯最高成就就是看到这些字幕。",
+      "size": 54,
+      "color": [
+        255,
+        60,
+        65
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1525.0,
+      "duration": 3.5,
+      "text": "你他妈到底会不会看小地图？那是给你指路的！",
+      "size": 51,
+      "color": [
+        255,
+        75,
+        55
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1530.0,
+      "duration": 3.0,
+      "text": "你的反应时间够恐龙灭绝一次了。",
+      "size": 57,
+      "color": [
+        255,
+        80,
+        70
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1535.0,
+      "duration": 3.5,
+      "text": "你跑得再久也改变不了你菜的事实。",
+      "size": 54,
+      "color": [
+        255,
+        90,
+        55
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1540.0,
+      "duration": 3.0,
+      "text": "你的手跟鸡爪似的，只适合刨土。",
+      "size": 51,
+      "color": [
+        255,
+        65,
+        80
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1545.0,
+      "duration": 3.5,
+      "text": "你这种人，连当反面教材都不够典型。",
+      "size": 57,
+      "color": [
+        255,
+        70,
+        55
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1550.0,
+      "duration": 3.0,
+      "text": "你玩得跟我家路由器一样，总是断连。",
+      "size": 54,
+      "color": [
+        255,
+        100,
+        75
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1555.0,
+      "duration": 3.5,
+      "text": "你是不是觉得敌人会追累了自己放弃？想太多。",
+      "size": 51,
+      "color": [
+        255,
+        55,
+        60
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1560.0,
+      "duration": 3.0,
+      "text": "你每捡一个道具都是在给自己续命，蠢货。",
+      "size": 57,
+      "color": [
+        255,
+        85,
+        65
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1565.0,
+      "duration": 3.5,
+      "text": "你他妈把盾牌道具当隐身用，真是天才。",
+      "size": 54,
+      "color": [
+        255,
+        60,
+        80
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1570.0,
+      "duration": 3.0,
+      "text": "你的逃跑距离加起来都能绕地球了，还是没赢。",
+      "size": 51,
+      "color": [
+        255,
+        75,
+        70
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1575.0,
+      "duration": 3.5,
+      "text": "你是不是在跟敌人玩躲猫猫？你他妈不是小孩了。",
+      "size": 57,
+      "color": [
+        255,
+        90,
+        60
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1580.0,
+      "duration": 3.0,
+      "text": "你的存在让“努力”这个词失去了意义。",
+      "size": 54,
+      "color": [
+        255,
+        65,
+        65
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1585.0,
+      "duration": 3.5,
+      "text": "你玩得这么烂还有脸继续，我佩服你的勇气。",
+      "size": 51,
+      "color": [
+        255,
+        80,
+        75
+      ],
+      "position": "top",
+      "font": "BaoTuXiaoBaiTi-2.ttf"
+    },
+    {
+      "time": 1590.0,
+      "duration": 3.0,
+      "text": "你这一局唯一的亮点就是开局那一秒。",
+      "size": 57,
+      "color": [
+        255,
+        70,
+        55
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    },
+    {
+      "time": 1595.0,
+      "duration": 3.5,
+      "text": "我操，快结束了你还这副死样子。",
+      "size": 54,
+      "color": [
+        255,
+        100,
+        70
+      ],
+      "position": "bottom",
+      "font": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "time": 1600.0,
+      "duration": 3.0,
+      "text": "最后一次嘲讽：你，就是个彻头彻尾的废物。",
+      "size": 63,
+      "color": [
+        255,
+        30,
+        30
+      ],
+      "position": "center",
+      "font": "MaokenAssortedSans.ttf"
+    }
+  ]
+}

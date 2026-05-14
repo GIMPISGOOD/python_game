@@ -1,0 +1,17 @@
+{
+  "high_scores": [
+    60,
+    50,
+    49,
+    35,
+    33
+  ],
+  "settings": {
+    "player_speed": 2820,
+    "enemy_speed": 210,
+    "win_score": 50000000,
+    "game_time": 1100000000,
+    "music_volume": 1.0,
+    "sfx_volume": 1.0
+  }
+}
